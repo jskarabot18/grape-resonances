@@ -92,7 +92,10 @@ export default function OracleResponse({ ranked, topN, grapeData }) {
       <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight tracking-tight">
         {aggregation.grapes.map((g, i) => (
           <span key={g.name}>
-            {i > 0 && <span className="text-ink-subtle mx-2">·</span>}
+            {/* NBSP keeps the dot with the preceding grape; the trailing
+                space is the line-break opportunity that lets a multi-grape
+                heading wrap inside the card on a narrow screen. */}
+            {i > 0 && <span className="text-ink-subtle">{'\u00A0\u00B7 '}</span>}
             <span className="italic">{g.name}</span>
           </span>
         ))}
