@@ -8,7 +8,7 @@ export default defineConfig({
   // Base path for GitHub Pages deployment.
   // Repo will live at github.com/jskarabot18/grape-resonances
   // → site at jskarabot18.github.io/grape-resonances/
-  base: '/grape-resonances/',
+  base: '/library/correspondence/grape-resonances/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
