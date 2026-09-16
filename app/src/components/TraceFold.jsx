@@ -45,7 +45,7 @@ const INTERPRETIVE_CLOSE = {
   prism:                   'Each grape carries one facet of your word; together they hold what no single one could.',
 };
 
-const REGION_RESONANCES_URL = 'https://jskarabot18.github.io/region-resonances/';
+const REGION_RESONANCES_URL = '/library/correspondence/region-resonances/';
 
 export default function TraceFold({ aggregation, coherence, regionIndex, grapeNarratives, matchedRegionCount }) {
   const { mode, grapes, skippedRegions } = aggregation;
