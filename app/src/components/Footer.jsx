@@ -20,14 +20,12 @@ export default function Footer() {
         <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs font-sans text-ink-muted">
           <a href="https://github.com/thevinotheca/thevinotheca.com" className="hover:text-wine transition-colors" target="_blank" rel="noreferrer">GitHub</a>
           <span className="text-ink-subtle">·</span>
-          <a href="/LICENSE" className="hover:text-wine transition-colors">License · CC BY-NC 4.0</a>
-          <span className="text-ink-subtle">·</span>
           <a href="/" className="hover:text-wine transition-colors">Vinotheca</a>
           <span className="text-ink-subtle">·</span>
           <a href="mailto:hello@codexvini.com" className="hover:text-wine transition-colors">Correspondence</a>
         </div>
         <p className="text-center text-xs font-sans text-ink-subtle mt-3">
-          © Jure Skarabot · MMXXVI
+          © Jure Skarabot · MMXXVI · All rights reserved
         </p>
       </div>
     </footer>
