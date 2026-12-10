@@ -3,7 +3,6 @@
 // ornament (❧, U+2767) instead of an emoji so the motto renders in
 // serif italic and inherits the wine-red colour of surrounding text.
 //
-// "License · CC BY-NC 4.0" is a single link to the LICENSE file in the repo
 // (matching the pattern used by Vinotheca, the Atlases, and TasteRank).
 
 export default function Footer() {
