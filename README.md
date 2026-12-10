@@ -81,4 +81,4 @@ rate-limit budget extended.
 
 ## License
 
-CC BY-NC 4.0. See `LICENSE`.
+All rights reserved.
